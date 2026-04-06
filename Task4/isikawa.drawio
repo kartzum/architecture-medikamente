@@ -1,0 +1,94 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram id="UAH4cW-avBewTqqp_66-" name="Page-1">
+    <mxGraphModel dx="818" dy="489" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GK4oRo_7eJgB1cFduvyc-1" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="20" y="360" as="sourcePoint" />
+            <mxPoint x="760" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GK4oRo_7eJgB1cFduvyc-2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="200" as="sourcePoint" />
+            <mxPoint x="320" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GK4oRo_7eJgB1cFduvyc-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;caret-color: rgba(0, 0, 0, 0.85); color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 18px; text-align: left; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt;Инфраструктура&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="140" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Проблемы развертывания и масштабирования" vertex="1">
+          <mxGeometry height="30" width="60" x="110" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Проблемы&amp;nbsp;&amp;nbsp;&lt;div&gt;отказоустойчивости&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="160" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="200" as="sourcePoint" />
+            <mxPoint x="560" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;caret-color: rgba(0, 0, 0, 0.85); color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 18px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: pre-wrap; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration: none; display: inline !important; float: none;&quot;&gt;Программное обеспечение&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="360" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Обеспечение&amp;nbsp;&amp;nbsp;&lt;div&gt;отказоустойчивости&lt;/div&gt;&lt;div&gt;сервисов&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="400" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Отсутствие CI/CD для упрощения сопровождения" vertex="1">
+          <mxGeometry height="30" width="60" x="330" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="520" as="sourcePoint" />
+            <mxPoint x="240" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;caret-color: rgba(0, 0, 0, 0.85); color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 18px; text-align: left; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt;Интеграция&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="40" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="254" y="520" as="sourcePoint" />
+            <mxPoint x="414" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;caret-color: rgba(0, 0, 0, 0.85); color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 18px; text-align: left; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt;Персонал&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="210" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-11" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="520" as="sourcePoint" />
+            <mxPoint x="640" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;caret-color: rgba(0, 0, 0, 0.85); color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 18px; text-align: left; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt;Процессы&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="450" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Проблемы&amp;nbsp;&lt;div&gt;разграничения доступа&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="70" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Шифрование при интеграции" vertex="1">
+          <mxGeometry height="30" width="60" x="30" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Недостаток опыта и навыков для работы с ПО и технологиями" vertex="1">
+          <mxGeometry height="30" width="60" x="240" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Доступ к данным без ограничений" vertex="1">
+          <mxGeometry height="30" width="60" x="180" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Отсутствие шифрования и защиты данных" vertex="1">
+          <mxGeometry height="30" width="60" x="490" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Классификация данных" vertex="1">
+          <mxGeometry height="30" width="60" x="420" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="GFQ-mIxpiUqLIkeBxuGj-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Возможность для пользователей удаления собственных данных" vertex="1">
+          <mxGeometry height="30" width="60" x="360" y="500" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,47 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram name="Page-1" id="WHFR8QmbfXHl2CgV4tvC">
+    <mxGraphModel dx="946" dy="440" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="2336" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hJ9RIL-wPEdTKVhIwnGV-3" edge="1" parent="1" source="hJ9RIL-wPEdTKVhIwnGV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="hJ9RIL-wPEdTKVhIwnGV-2" value="Процессинг">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hJ9RIL-wPEdTKVhIwnGV-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Сотрудник склада" vertex="1">
+          <mxGeometry height="60" width="120" x="380" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="hJ9RIL-wPEdTKVhIwnGV-23" edge="1" parent="1" source="hJ9RIL-wPEdTKVhIwnGV-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="hJ9RIL-wPEdTKVhIwnGV-22" value="Просмотр/редактирование">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hJ9RIL-wPEdTKVhIwnGV-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Обработка ТМЦ" vertex="1">
+          <mxGeometry height="80" width="80" x="660" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="hJ9RIL-wPEdTKVhIwnGV-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#0000FF;" value="Шифрование">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="760" y="360" as="sourcePoint" />
+            <mxPoint x="930" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hJ9RIL-wPEdTKVhIwnGV-21" edge="1" parent="1" source="hJ9RIL-wPEdTKVhIwnGV-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="hJ9RIL-wPEdTKVhIwnGV-25" value="Процессинг">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="610" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hJ9RIL-wPEdTKVhIwnGV-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Бухгалтер" vertex="1">
+          <mxGeometry height="60" width="120" x="380" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="hJ9RIL-wPEdTKVhIwnGV-22" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Хранилище документов бух. учета/ТМЦ" vertex="1">
+          <mxGeometry height="60" width="120" x="940" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="hJ9RIL-wPEdTKVhIwnGV-26" edge="1" parent="1" source="hJ9RIL-wPEdTKVhIwnGV-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="hJ9RIL-wPEdTKVhIwnGV-22" value="Просмотр/редактирование">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hJ9RIL-wPEdTKVhIwnGV-25" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Обработка бух. учета" vertex="1">
+          <mxGeometry height="80" width="80" x="660" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
